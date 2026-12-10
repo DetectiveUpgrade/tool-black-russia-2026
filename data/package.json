@@ -1,0 +1,15 @@
+{
+  "build": "ymtc-e36633",
+  "stack": [
+    "typescript",
+    "ruby",
+    "lua"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 521,
+  "rev": "phqj-75a4"
+}
