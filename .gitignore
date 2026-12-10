@@ -1,0 +1,7 @@
+# ymtc-e36633
+*.tsbuildinfo
+tmp/
+*.luac
+dist/
+.DS_Store
+# zhk4-3ba5
