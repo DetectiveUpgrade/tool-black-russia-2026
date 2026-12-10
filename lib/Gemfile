@@ -1,0 +1,5 @@
+# tool-black-russia-2026 gems (build ymtc-e36633)
+source "https://rubygems.org"
+
+gem "rspec"
+# shu3-e475
